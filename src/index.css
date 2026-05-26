@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-color: #f3f4f6;
+  --bg-card: #ffffff;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --border-color: #e5e7eb;
+  
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  
+  --column-bg: #f9fafb;
+  
+  --priority-low-bg: #d1fae5;
+  --priority-low-text: #065f46;
+  --priority-medium-bg: #fef3c7;
+  --priority-medium-text: #92400e;
+  --priority-high-bg: #fee2e2;
+  --priority-high-text: #991b1b;
+  --priority-urgent-bg: #fce7f3;
+  --priority-urgent-text: #9d174d;
+  
+  --breached-bg: #fef2f2;
+  --breached-border: #f87171;
+  --breached-text: #dc2626;
+
+  --transition-speed: 0.2s;
+  
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.18);
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.dark {
+  --bg-color: #111827;
+  --bg-card: #1f2937;
+  --text-main: #f9fafb;
+  --text-muted: #9ca3af;
+  --border-color: #374151;
+  
+  --primary: #6366f1;
+  --primary-hover: #4f46e5;
+  
+  --column-bg: #111827;
+  
+  --priority-low-bg: rgba(6, 95, 70, 0.4);
+  --priority-low-text: #a7f3d0;
+  --priority-medium-bg: rgba(146, 64, 14, 0.4);
+  --priority-medium-text: #fde68a;
+  --priority-high-bg: rgba(153, 27, 27, 0.4);
+  --priority-high-text: #fecaca;
+  --priority-urgent-bg: rgba(157, 23, 77, 0.4);
+  --priority-urgent-text: #fbcfe8;
+  
+  --breached-bg: rgba(220, 38, 38, 0.1);
+  --breached-border: rgba(248, 113, 113, 0.5);
+  --breached-text: #f87171;
+
+  --glass-bg: rgba(31, 41, 55, 0.7);
+  --glass-border: rgba(255, 255, 255, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+  overflow-x: hidden;
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #4b5563;
+}
